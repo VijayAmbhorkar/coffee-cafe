@@ -1,0 +1,62 @@
+<div class="clients-wrapper">
+  <div class="container">
+    <div class="clients-main">
+      <div class="title-content">
+        <img src="/assets/images/client-says/quotes.png" alt="" />
+        <h2>What Client Says?</h2>
+      </div>
+      <ngb-carousel
+        #carousel
+        [interval]="3000"
+        [showNavigationArrows]="false"
+        [showNavigationIndicators]="false"
+        [pauseOnHover]="pauseOnHover()"
+        [pauseOnFocus]="pauseOnFocus()"
+        (slide)="onSlide($event)"
+      >
+        <ng-template ngbSlide>
+          <div class="text-center d-flex flex-column align-items-center slide-content">
+            <!-- <img src="/assets/images/hero/hero.png" alt="" /> -->
+            <p>
+              Nullam sit amet sem metus. Nam nec metus eudia viverra nec nibh. Donec euismod
+              malesuada, quis egestas eget. Vivmus quam erat slliitudin.
+            </p>
+            <div class="clients-content d-flex">
+              <img src="/assets/images/client-says/client.png" alt="" />
+              <div class="d-flex align-items-start flex-column">
+                <h6>Liam Olivia</h6>
+                <span>Restaurant Clients</span>
+              </div>
+            </div>
+          </div>
+        </ng-template>
+
+        <ng-template ngbSlide>
+          <div class="text-center d-flex flex-column align-items-center slide-content">
+            <!-- <img src="/assets/images/hero/hero.png" alt="" /> -->
+            <p>
+              Nullam sit amet sem metus. Nam nec metus eudia viverra nec nibh. Donec euismod
+              malesuada, quis egestas eget. Vivmus quam erat slliitudin.
+            </p>
+            <div class="clients-content d-flex">
+              <img src="/assets/images/client-says/client.png" alt="" />
+              <div class="d-flex align-items-start flex-column">
+                <h6>Liam Olivia</h6>
+                <span>Restaurant Clients</span>
+              </div>
+            </div>
+          </div>
+        </ng-template>
+      </ngb-carousel>
+
+      <div class="custom-carousel-controls">
+        <button type="button" class="btn-custom" (click)="prevSlide()">
+          <i class="fa-solid fa-arrow-left-long"></i>
+        </button>
+        <button type="button" class="btn-custom" (click)="nextSlide()">
+          <i class="fa-solid fa-arrow-right-long"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

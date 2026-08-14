@@ -1,0 +1,44 @@
+<div class="blogs-wrapper">
+  <div class="container">
+    <div class="blogs-main">
+      <div class="title-content">
+        <h2>Coffee So Very Good Even your alarm Clock will Smile. View Services</h2>
+        <img src="/assets/images/coffee-smile/fav.png" alt="Cup" />
+      </div>
+
+      <swiper-container
+        space-between="31"
+        slides-per-view="1"
+        loop="true"
+        autoplay="true"
+        autoplay-delay="2000"
+        autoplay-disable-on-interaction="false"
+        pagination="true"
+        navigation-next-el=".swiper-button-next-custom"
+        navigation-prev-el=".swiper-button-prev-custom"
+        breakpoints='{"0": {"slidesPerView": 1}, "576": {"slidesPerView": 2}, "1440": {"slidesPerView": 3}}'
+        class="mySwiper"
+      >
+          @for (data of CardData; track $index) {
+            <swiper-slide class="card">
+              <div class="img-data-content">
+                <h2>{{ data.title }}</h2>
+                <img [src]="data.imgUrl" alt="Img-blog" class="main-img" />
+
+                <div class="read-date-content">
+                  <a href=""> Read More + </a>
+                  <img [src]="data.smImgUrl" alt="sm-img" class="sm-img" />
+                </div>
+              </div>
+            </swiper-slide>
+          }
+      </swiper-container>
+
+      <div class="swiper-controls-wrapper">
+        <button class="swiper-button-prev-custom">&#8592;</button>
+        <div class="pagination-render-target"></div>
+        <button class="swiper-button-next-custom">&#8594;</button>
+      </div>
+    </div>
+  </div>
+</div>

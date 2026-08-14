@@ -1,0 +1,33 @@
+.images-wrapper {
+    .images-main {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 24px;
+
+        img {
+            width: 100%;
+            max-width: 395px;
+
+            @media (max-width:1600px) {
+                max-width: 275px;
+            }
+
+            @media (max-width:1440px) {
+                max-width: 232px;
+            }
+
+            @media (max-width:1024px) {
+                max-width: 150px;
+            }
+
+            @media (max-width:768px) {
+                max-width: 100px;
+            }
+
+            @media (max-width:576px) {
+                max-width: 100px;
+            }
+        }
+    }
+}

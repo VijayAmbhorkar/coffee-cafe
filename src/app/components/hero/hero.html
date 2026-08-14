@@ -1,0 +1,50 @@
+<div class="hero-wrapper">
+  <div class="hero-main">
+    <ngb-carousel
+      #carousel
+      [interval]="150000"
+      [showNavigationArrows]="false"
+      [showNavigationIndicators]="false"
+      [pauseOnHover]="pauseOnHover()"
+      [pauseOnFocus]="pauseOnFocus()"
+      (slide)="onSlide($event)"
+    >
+      <ng-template ngbSlide >
+        <div class="text-center d-flex flex-column align-items-center slide-content" >
+          <img src="/assets/images/hero/hero.png" alt="" />
+          <p>
+            Praesent erat orci, consequat eu pellentesque at, dignissim sed justo. Nam vehicula
+            lacus non posuere lobortis sed tincidunt.
+          </p>
+          <div class="links-btn-content d-flex">
+            <a href="" class="discover">Discover More+</a>
+            <a href="" class="food">Food More+</a>
+          </div>
+        </div>
+      </ng-template>
+
+      <ng-template ngbSlide>
+        <div class="text-center d-flex flex-column align-items-center slide-content">
+          <img src="/assets/images/hero/hero.png" alt="" />
+          <p>
+            Praesent erat orci, consequat eu pellentesque at, dignissim sed justo. Nam vehicula
+            lacus non posuere lobortis sed tincidunt.
+          </p>
+          <div class="links-btn-content d-flex">
+            <a href="" class="discover">Discover More+</a>
+            <a href="" class="food">Food More+</a>
+          </div>
+        </div>
+      </ng-template>
+    </ngb-carousel>
+
+    <div class="custom-carousel-controls">
+      <button type="button" class="btn-custom" (click)="prevSlide()">
+        <i class="fa-solid fa-arrow-left-long"></i>
+      </button>
+      <button type="button" class="btn-custom" (click)="nextSlide()">
+        <i class="fa-solid fa-arrow-right-long"></i>
+      </button>
+    </div>
+  </div>
+</div>

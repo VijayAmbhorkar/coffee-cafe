@@ -1,0 +1,11 @@
+.images-wrapper {
+    .imgs-content {
+        display: flex;
+        justify-content: center;
+        gap: 24px;
+
+        img {
+            max-width: 395px;
+        }
+    }
+}

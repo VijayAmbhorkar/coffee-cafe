@@ -1,0 +1,183 @@
+.hero-wrapper {
+    position: relative;
+
+
+    .hero-main {
+
+        .slide-content {
+            padding: 148px 0;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+
+            @media (max-width:1024px) {
+                padding: 128px 0;
+            }
+
+            @media (max-width:576px) {
+                padding: 60px 0;
+                background-color: #2E2E31;
+                z-index: 2;
+            }
+
+            /*
+ &::before {
+                content: " ";
+                position: absolute;
+                top: 0;
+                left: 0;
+                height: 100%;
+                width: 100%;
+                background-position: top;
+                background-repeat: no-repeat;
+                background-size: contain;
+                z-index: -1;
+                @media (max-width:576px) {
+                    opacity: 0.7;
+                }
+            }
+*/
+
+
+            img {
+                max-width: 864px;
+
+                @media (max-width:1024px) {
+                    max-width: 576px;
+                }
+
+                @media (max-width:576px) {
+                    max-width: 300px;
+                }
+            }
+
+            p {
+                margin: 56px 0;
+                color: #FFFFFF;
+                font-size: 20px;
+                max-width: 666px;
+                line-height: 1.8em;
+
+                @media (max-width:576px) {
+                    margin: 25px 0;
+                    font-size: 14px;
+                }
+            }
+
+            .links-btn-content {
+                justify-content: center;
+                gap: 20px;
+                position: relative;
+                z-index: 5;
+
+                .discover {
+                    background-color: #BD9675;
+                    color: #ffffff;
+                    padding: 18px 39px;
+                    border-radius: 50px;
+                    line-height: 1.5em;
+                    font-size: 16px;
+                    transition: all ease-in-out 0.2s;
+
+                    &:hover {
+                        background-color: #2E2E31;
+                        color: #BD9675;
+                    }
+
+                    @media (max-width:576px) {
+                        padding: 10px;
+                        font-size: 12px;
+                    }
+                }
+
+                .food {
+                    display: flex;
+                    align-items: center;
+                    background-color: #2E2E31;
+                    color: #ffffff;
+                    padding: 15px 49px;
+                    border-radius: 50px;
+                    font-size: 16px;
+                    line-height: 1.5em;
+                    transition: all ease-in-out 0.2s;
+
+                    &:hover {
+                        color: #BD9675;
+                    }
+
+                    @media (max-width:576px) {
+                        padding: 10px 22px;
+                        font-size: 12px;
+                    }
+                }
+            }
+
+        }
+
+        ::ng-deep .carousel-inner>.carousel-item:nth-child(1) .slide-content {
+            background-image: url('/assets/images/hero/banner.png');
+        }
+
+        ::ng-deep .carousel-inner>.carousel-item:nth-child(2) .slide-content {
+            background-image: url('/assets/images/hero/banner.png');
+        }
+
+
+        .custom-carousel-controls {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 90%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 5;
+
+            @media (max-width:768px) {
+                top: 85%;
+                left: 90%;
+                width: 150px;
+                height: 50px;
+                transform: translatex(-90%);
+            }
+
+            @media (max-width:576px) {
+                width: 70px;
+            }
+
+            button.btn-custom {
+                width: 90px;
+                height: 90px;
+                border: 1px solid rgb(255 255 255 / 20%);
+                border-radius: 50px;
+                background-color: transparent;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: #FFFFFF;
+                transition: all ease-in-out 0.2s;
+
+                @media (max-width:1199px) {
+                    width: 60px;
+                    height: 60px;
+                }
+
+                @media (max-width:1024px) {
+                    width: 50px;
+                    height: 50px;
+                }
+
+                @media (max-width:576px) {
+                    width: 30px;
+                    height: 30px;
+                    font-size: 8px;
+                }
+
+                &:hover {
+                    border: 1px solid #ffffff;
+                }
+            }
+        }
+    }
+}

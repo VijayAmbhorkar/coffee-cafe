@@ -1,0 +1,64 @@
+<div class="menus-wrapper">
+  <div class="container">
+    <div class="menus-main">
+      <div class="menus-title-content">
+        <img src="/assets/images/menus/top-cup.png" alt="" />
+        <h2>Our Special Menus</h2>
+        <p>
+          Proin at lorem justo. Sed maximus risus hendrerit ipsum sodales, vel consequat dui
+          ultrices. Vestibulum ante ipsum primis in faucibus orci luctus.
+        </p>
+      </div>
+      <!-- Tabs Section -->
+      <ul
+        ngbNav
+        #nav="ngbNav"
+        [activeId]="active()"
+        (activeIdChange)="active.set($event)"
+        class="nav-tabs"
+      >
+        @for (item of Series; track $index) {
+          <li [ngbNavItem]="$index">
+            <button ngbNavLink>{{ item }}</button>
+            @if (item !== 'Arabica') {
+              <span>/</span>
+            }
+            <ng-template ngbNavContent>
+              <div class="ng-template-content">
+                @for (item of TableContent; track $index) {
+                  <ul class="table-content">
+                    <li class="num-list">
+                      <span> 0{{ 1 + $index }}. </span>
+
+                      <div class="cards-img-text-content">
+                        <img [src]="item.img" alt="" />
+                        <div class="">
+                          <h5>{{ item.title }}</h5>
+                          <p>{{ item.para }}</p>
+                        </div>
+                      </div>
+                    </li>
+
+
+                    <li class="center-description">{{ item.centerDescription }}</li>
+
+                    <li class="last-description">
+                      <p class="new-price">{{ item.newPrice }}</p>
+                      <p class="old-price">{{ item.oldPrice }}</p>
+                      @if (item.dicount) {
+                        <span class="discount-price">{{ item.discPrice }}</span>
+                      }
+                    </li>
+                  </ul>
+                }
+              </div>
+            </ng-template>
+          </li>
+        }
+      </ul>
+
+      <div [ngbNavOutlet]="nav" class="w-100"></div>
+      <button class="view-details">View all coffee +</button>
+    </div>
+  </div>
+</div>

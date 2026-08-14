@@ -1,0 +1,128 @@
+.supports-wrapper {
+    padding: 150px 0 75px;
+    color: white;
+    position: relative;
+
+    @media (max-width:991px) {
+        padding: 50px 0;
+    }
+
+    @media (max-width:576px) {
+        padding: 25px 0;
+    }
+
+    &::before {
+        content: " ";
+        position: absolute;
+        top: 0;
+        right: 0;
+        height: 100%;
+        width: 100%;
+        // border: 1px solid red;
+        // z-index: 5;
+        background-image: url('/assets/images/upper-lines.png');
+        background-repeat: no-repeat;
+        background-size: auto;
+        background-position: top right;
+        z-index: -1;
+    }
+
+    .supports-main {
+        position: relative;
+        z-index: 5;
+
+        .list-content {
+            gap: 24px;
+
+            @media (max-width:768px) {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            li {
+                .head {
+                    color: #ffffff;
+                    font-family: "Oswald", sans-serif;
+                    font-size: 20px;
+                    line-height: 1.2;
+                    margin-bottom: 30px;
+
+                    @media (max-width:768px) {
+                        margin-bottom: 10px;
+                    }
+
+                }
+
+                .para {
+                    color: #B5B5B5;
+                    font-size: 16px;
+                    line-height: 2;
+
+                    @media (max-width:1024px) {
+                        font-size: 14px;
+                        line-height: 1.5;
+                    }
+                }
+
+                a {
+                    transition: all ease-in-out 0.2s;
+                    color: #B5B5B5;
+                    font-size: 16px;
+                    line-height: 2;
+
+                    @media (max-width:1024px) {
+                        font-size: 14px;
+                    }
+
+                    &:hover {
+                        color: #ffffff;
+                    }
+                }
+            }
+
+            .working-main {
+                gap: 102px;
+
+                @media (max-width:1024px) {
+                    gap: 30px;
+                }
+
+                @media (max-width:576px) {
+                    flex-direction: column;
+                }
+
+                .para-content {
+                    gap: 102px;
+
+                    @media (max-width:1024px) {
+                        gap: 15px;
+                    }
+
+                    .working-para {
+                        max-width: 173px;
+                    }
+
+                    .working-para-sec {
+                        width: 100%;
+                        max-width: 175px;
+                    }
+                }
+
+                .address-content {
+                    display: flex;
+                    gap: 24px;
+
+                    li {
+                        max-width: 251px !important;
+
+                        a {
+                            display: inline-block;
+                        }
+                    }
+
+
+                }
+            }
+        }
+    }
+}

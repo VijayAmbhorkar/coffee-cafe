@@ -1,0 +1,89 @@
+.clients-wrapper {
+    position: relative;
+    padding: 116px 0 140px;
+
+    // border: 1px solid red;
+    @media (max-width:1024px) {
+        padding: 96px 0 50px;
+    }
+
+    @media (max-width:576px) {
+        padding: 70px 0 15px;
+    }
+
+    &::before {
+        content: " ";
+        position: absolute;
+        top: 28px;
+        // bottom: 0;
+        right: 0;
+        width: 100%;
+        height: calc(100% - 28px);
+        background-image: url('/assets/images/lower-lines.png');
+        background-position: bottom right;
+        background-repeat: no-repeat;
+        background-size: auto;
+        border-top: 1px dashed #BD9675;
+        z-index: -1;
+    }
+
+    .clients-main {
+        span {
+            background-color: #BD9675;
+            position: absolute;
+            top: 0px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #ffffff;
+            font-size: 26px;
+            line-height: 24px;
+            padding: 16px 39px;
+            border-radius: 50px;
+
+            @media (max-width:1024px) {
+                font-size: 18px;
+                line-height: 18px;
+                padding: 16px 27px;
+            }
+
+            @media (max-width:768px) {
+                font-size: 14px;
+                line-height: 14px;
+                padding: 10px 16px;
+                top: 10px;
+            }
+
+
+        }
+
+        ul {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 24px;
+
+            @media (max-width:991px) {
+                flex-wrap: wrap;
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            @media (max-width:576px) {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            li {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                img {
+                    width: 100%;
+                    max-width: 196px;
+
+                    @media (max-width:576px) {
+                        max-width: 100px;
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,9 @@
+<div class="images-wrapper">
+  <div class="container-fluid">
+    <div class="imgs-content">
+      @for (item of imgList; track $index) {
+        <img [src]="item.url" [alt]="item.alt" />
+      }
+    </div>
+  </div>
+</div>

@@ -1,0 +1,58 @@
+<div class="blogs-wrapper">
+  <div class="container">
+    <div class="blogs-main">
+      <div class="title-content">
+        <img src="/assets/images/blogs/svg.png" alt="Cup" />
+        <h2>Latest New and blogs</h2>
+        <p>
+          Proin at lorem justo. Sed maximus risus hendrerit ipsum sodales, vel consequat dui
+          ultrices. Vestibulum ante ipsum primis in faucibus orci luctus.
+        </p>
+      </div>
+
+      <swiper-container
+        space-between="31"
+        slides-per-view="1"
+        loop="true"
+        autoplay="true"
+        autoplay-delay="1500"
+        autoplay-disable-on-interaction="false"
+        pagination="true"
+        navigation-next-el=".swiper-button-next-custom"
+        navigation-prev-el=".swiper-button-prev-custom"
+        breakpoints='{"0": {"slidesPerView": 1}, "576": {"slidesPerView": 2}, "1440": {"slidesPerView": 3}}'
+        class="mySwiper"
+      >
+        @for (item of CardData; track $index) {
+          <swiper-slide class="card">
+            <div class="img-data-content">
+              <img [src]="item.imgUrl" alt="Img-blog" class="main-img" />
+
+              <div class="msg-cmt-content">
+                <a href="" class="msg-cmt"
+                  ><img src="/assets/images/blogs/contact.png" alt="" /> by Tanvir</a
+                >
+                <a href="" class="msg-cmt"
+                  ><img src="/assets/images/blogs/msg.png" alt="" /> 02 Comments</a
+                >
+              </div>
+
+              <h2>{{ item.title }}</h2>
+
+              <div class="read-date-content">
+                <a href=""> Read More + </a>
+                <span>{{ item.date }}</span>
+              </div>
+            </div>
+          </swiper-slide>
+        }
+      </swiper-container>
+
+      <div class="swiper-controls-wrapper">
+        <button class="swiper-button-prev-custom">&#8592;</button>
+        <div class="pagination-render-target"></div>
+        <button class="swiper-button-next-custom">&#8594;</button>
+      </div>
+    </div>
+  </div>
+</div>

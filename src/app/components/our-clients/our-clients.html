@@ -1,0 +1,15 @@
+<div class="clients-wrapper">
+  <div class="container">
+    <div class="clients-main">
+      <span> 5520k+ Our Clients </span>
+
+      <ul>
+        @for (item of Img; track $index) {
+          <li>
+            <img [src]="item.url" [alt]="item.alt" />
+          </li>
+        }
+      </ul>
+    </div>
+  </div>
+</div>

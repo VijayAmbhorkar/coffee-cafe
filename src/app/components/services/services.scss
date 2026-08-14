@@ -1,0 +1,188 @@
+.blogs-wrapper {
+    padding: 133px 0 140px;
+    position: relative;
+    background-color: #1b1b1b;
+
+    @media (max-width:1200px) {
+        padding: 70px 0 80px;
+    }
+
+    @media (max-width:991px) {
+        padding: 70px 0;
+    }
+
+
+    @media (max-width:768px) {
+        padding: 50px 0;
+    }
+
+
+    &::before {
+        content: " ";
+        position: absolute;
+        top: 80px;
+        right: 76px;
+        width: 298px;
+        height: 298px;
+        background-image: url("/assets/images/coffee-smile/cup.png");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+
+        @media (max-width:1440px) {
+            right: 15px;
+        }
+
+
+        @media (max-width:1200px) {
+            width: 200px;
+            height: 200px;
+        }
+
+        @media (max-width:1024px) {
+            width: 150px;
+            height: 150px;
+        }
+
+        @media (max-width:768px) {
+            display: none;
+        }
+    }
+
+    .blogs-main {
+        position: relative;
+
+        .title-content {
+            text-align: center;
+            max-width: 665px;
+            margin: 0 auto 57px;
+
+            @media (max-width:768px) {
+                margin: 0 auto 25px;
+            }
+
+            h2 {
+                font-size: 50px;
+                line-height: 1.2;
+                color: #FFFFFF;
+                font-family: "Oswald", sans-serif;
+                margin: 15px 0 26px;
+                font-weight: 400;
+
+                @media (max-width:768px) {
+                    font-size: 22px;
+                    margin: 10px 0;
+                }
+            }
+
+        }
+
+        swiper-container {
+
+            width: 100%;
+            display: block;
+            // Hide Swiper's native absolute pagination block layout 
+            // so our custom control flexbox coordinates them cleanly
+            --swiper-pagination-bottom: relative;
+            --swiper-pagination-position: relative;
+        }
+
+        .img-data-content {
+            max-width: 416px;
+            margin: 0 auto;
+
+            .main-img {
+                width: 100%;
+                max-width: 416px;
+                display: block;
+                margin: 29px 0 25px;
+            }
+
+
+            h2 {
+                color: #FFFFFF;
+                font-size: 30px;
+                line-height: 1.2;
+                font-weight: 400;
+                font-family: "Oswald", sans-serif;
+
+                @media (max-width:768px) {
+                    font-size: 20px;
+                }
+            }
+
+            .read-date-content {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+
+                a {
+                    color: #B5B5B5;
+
+                    @media (max-width:768px) {
+                        font-size: 14px;
+                    }
+                }
+
+                .sm-img {
+                    max-width: 50px;
+                }
+            }
+        }
+
+        /* NEW: Flexbox layout to align custom elements perfectly with image layout specs */
+        .swiper-controls-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 61px;
+            position: relative;
+            z-index: 5;
+
+            @media (max-width:768px) {
+                margin-top: 40px;
+            }
+
+            @media (max-width:576px) {
+                margin-top: 20px;
+            }
+
+            button {
+                background: transparent;
+                border: 1px solid transparent;
+                color: #B5B5B5;
+                font-size: 20px;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                padding: 0 5px;
+                display: flex;
+                align-items: center;
+                border-radius: 50%;
+
+                &:hover {
+                    color: #BD9675;
+                    border: 1px solid #BD9675;
+                }
+            }
+        }
+    }
+}
+
+// Global Custom elements modifiers using Angular deep selectors 
+:host ::ng-deep {
+    swiper-slide.card {
+        height: 100%;
+        background-color: transparent;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: inherit;
+        max-width: 306px;
+        max-height: 408px;
+        border: 1px solid rgb(255 255 255 / 20%);
+        padding: 41px 31px 31px;
+        border-radius: 20px;
+    }
+}

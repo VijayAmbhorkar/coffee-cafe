@@ -1,0 +1,50 @@
+<div class="history-wrapper">
+  <div class="container-fluid">
+    <div class="history-main">
+      <div class="left-content">
+        <div class="d-flex left-data-upper">
+          <div class="main-img-content">
+            <img src="/assets/images/history/img1.png" alt="" class="main-img" />
+            <!-- <img src="/assets/images/history/small-img.png" alt="" class="" /> -->
+          </div>
+          <div class="left-text-content">
+            <h3>Explore The History Of the Cafe</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam mi sem, tristique vel
+              blandit sed, varius id tellus. Pellentesque pretium bibendum velit, at interdum libero
+              cursus sit amet. Fusce ac faucibus elit.
+            </p>
+
+            <ul class="bouncer-content">
+              @for (item of Bouncer; track $index) {
+                <li>
+                  <img [src]="item.url" [alt]="item.alt" class="svg-img" />
+                  {{ item.text }}
+                </li>
+              }
+            </ul>
+          </div>
+        </div>
+
+        <div class="visitors-content">
+          <h2 class="visitor">Visitors</h2>
+          <span class="shadow-num">95k</span>
+        </div>
+      </div>
+
+      <div class="right-content">
+        <div class="rounded-img-content">
+          <img src="/assets/images/history/rounder.png" alt="" class="rounder-img" />
+          <!-- <img src="/assets/images/history/since.png" alt="" class="since-img" /> -->
+        </div>
+
+        <div class="">
+          <button class="play-content">
+            <i class="fa-solid fa-play"></i>
+          </button>
+          <img src="/assets/images/history/img3.png" alt="" class="coffee-img" />
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
